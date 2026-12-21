@@ -9,7 +9,7 @@
 [![Paper](https://img.shields.io/badge/poster-colm-red)](https://colm.eventhosts.cc/virtual/2026/poster/1764)
 [![Tasks](https://img.shields.io/badge/tasks-20-blue)](#tasks)
 [![Methods](https://img.shields.io/badge/methods-4-green)](#baselines)
-[![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange)](LICENSE)
 
 **SkillLearnBench**: A benchmark for continual learning methods that generate agent skills for real-world tasks. <br>
 20 skill-dependent tasks · 15 sub-domains · 100 verified instances
